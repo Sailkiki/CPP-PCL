@@ -19,8 +19,6 @@ add_definitions(${PCL_DEFINITIONS})
 add_executable(pcl_hello_world src/hello_world.cpp)
 add_executable(filter src/Filter.cpp)
 add_executable(features src/Features.cpp)
-add_executable(stream_demo src/stream_demo.cpp)
-add_executable(cloud_structure_demo src/cloud_structure_demo.cpp)
 
 # 链接PCL库到可执行文件
 target_link_libraries(pcl_hello_world ${PCL_LIBRARIES})
